@@ -1,0 +1,12 @@
+{
+  "buildCommand": "yarn run build:check",
+  "devCommand": "yarn run dev",
+  "framework": "vite",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
